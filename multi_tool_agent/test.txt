@@ -1,6 +1,0 @@
-There are 3 employees at Mustafa Empire LLC. They are John, Mary and Susan.
-The highest salary is 1000000.
-the lowest salary is 1000.
-John's salary is 500000.
-Mary's salary is 300000.
-Susan's salary is 200000.

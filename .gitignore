@@ -2,3 +2,11 @@
 .DS_Store
 multi_tool_agent/.env
 multi_tool_agent/__pycache__/
+.venv/
+venv/
+.env
+*.env
+!.env.example
+__pycache__/
+*.pyc
+.claude/settings.local.json
